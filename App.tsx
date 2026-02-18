@@ -112,7 +112,7 @@ const App: React.FC = () => {
       </div>
 
       {/* 1. HERO SECTION */}
-      <div className="relative min-h-[90vh] flex items-end bg-luxury-900 text-white overflow-hidden pt-24 md:pt-0 pb-16 md:pb-24">
+      <div className="relative min-h-[90vh] flex items-end bg-luxury-900 text-white overflow-hidden pt-24 md:pt-0 pb-6 md:pb-12">
         {/* Watermark */}
         <div className="absolute top-4 left-4 z-50 opacity-40 text-[10px] tracking-widest uppercase font-light text-white/80 pointer-events-none select-none">
           Material de Teste - Não Republicar
@@ -130,7 +130,7 @@ const App: React.FC = () => {
         </div>
 
         <div className="relative z-10 container mx-auto px-6">
-          <div className="max-w-3xl animate-fade-in space-y-6">
+          <div className="max-w-3xl animate-fade-in space-y-4">
             
             <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-gold-500/20 border border-gold-500/30 backdrop-blur-md text-gold-400 text-[10px] uppercase tracking-widest font-bold">
               <Star size={10} fill="currentColor" />
@@ -145,7 +145,7 @@ const App: React.FC = () => {
               Especialista em transformar sorrisos e resgatar autoestima em Balneário Camboriú. Vamos conversar sobre o seu sorriso?
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
+            <div className="flex flex-col sm:flex-row gap-4 pt-2">
               <Button>
                 <MessageCircle size={20} />
                 Agendar 1ª Consulta Gratuita
